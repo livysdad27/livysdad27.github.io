@@ -4,6 +4,6 @@
 
 layout: home
 ---
-![My Anvil](images/anvil.jpg)
+![The Kingfisher](images/kingfisher.jpg)
 
 
